@@ -295,7 +295,7 @@
 	- the law pertaining to punishment for acts of violence and other (similar) crimes.
 - 그 따위 것
 	- such a thing/that sort of thing.
-<!--SR:!2026-11-27,223,270-->
+<!--SR:!2029-03-22,841,290-->
 ?end
 
 ## 마치 #card
