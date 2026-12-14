@@ -394,7 +394,7 @@
 	- Let's be artists, right now. Right away. How?
 - 정부가 가격 개입에서 손을 떼면 소비자도 당장은 부담이 커질 수 있다.
 	- When the government takes its hands off the price, consumers may immediately feel burdened.
-<!--SR:!2026-04-28,1,250-->
+<!--SR:!2026-12-14,1,230-->
 ?end
 
 ## 모자라다 #card
