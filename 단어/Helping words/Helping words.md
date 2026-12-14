@@ -422,7 +422,7 @@
 	- thorough change
 - 철저한 토론
 	- thorough discussion
-<!--SR:!2026-11-11,29,270-->
+<!--SR:!2027-03-03,80,270-->
 ?end
 
 ## 평범하다 #card
