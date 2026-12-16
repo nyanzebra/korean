@@ -259,7 +259,7 @@
 	- in less than ten minutes.
 ### Notes
 - 미만 excludes the number itself (50점 미만 = under 50); 이하 = 50 or less, including it
-<!--SR:!2026-10-09,18,250-->
+<!--SR:!2026-12-25,10,230-->
 ?end
 
 ## 최소 #card
