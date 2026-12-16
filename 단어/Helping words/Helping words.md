@@ -268,9 +268,25 @@
 - least
 - minimum
 ### 예
-- 그는 최소의 비용으로 그것을 그럭저럭 해냈다
-	- He managed to do it at the minimum of cost.
+- 그는 최소의 비용으로 그것을 그럭저럭 해냈다
+	- He managed to do it at the minimum of cost.
 <!--SR:!2027-01-03,32,270-->
+?end
+
+## 최소한 #card
+?begin
+### 뜻
+- at the very least
+- at a minimum
+
+### 예
+- 최소한의 예의는 지켜야죠
+  - You should at least maintain basic manners
+- 최소한 일주일 전에는 예약해야 해요
+  - You need to reserve at least a week in advance
+
+### Notes
+- Related: 최소 (minimum, as a noun/quantity); 최소한 is often used adverbially
 ?end
 
 ## 최대 #card
