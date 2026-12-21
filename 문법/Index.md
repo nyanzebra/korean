@@ -60,6 +60,7 @@ Key points:
 - [[Every X and Some X.md|Every X & Some X]] - Distributive quantifiers
 - [[는 데.md|는 데]] - Where/the place where
 - [[대로.md|대로]] - As/according to/in the way
+- [[더러_보고.md|더러 & 보고]] - To (someone) — colloquial equivalent of 에게/한테
 - [[도...도.md|도...도]] - Both...and (also patterns)
 - [[로서_로써_로 인하여.md|로서 & 로써 & 로 인하여]] - As/by means of/because of
 - [[만 vs 뿐.md|만 vs 뿐]] - Only (comparison)

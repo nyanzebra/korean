@@ -14,6 +14,7 @@ Particles that attach directly to nouns to mark grammatical relationships.
 - [[문법/01-조사/Every X and Some X|Every X & Some X]] - Distributive quantifiers
 - [[문법/01-조사/는 데|는 데]] - Where/the place where
 - [[문법/01-조사/대로|대로]] - As/according to/in the way
+- [[문법/01-조사/더러_보고|더러 & 보고]] - To (someone) — colloquial equivalent of 에게/한테
 - [[문법/01-조사/도...도|도...도]] - Both...and (also patterns)
 - [[문법/01-조사/로서_로써_로 인하여|로서 & 로써 & 로 인하여]] - As/by means of/because of
 - [[문법/01-조사/만 vs 뿐|만 vs 뿐]] - Only (comparison)
